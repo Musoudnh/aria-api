@@ -1,0 +1,20 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKS",
+    "nixpacksPlan": {
+      "phases": {
+        "install": {
+          "cmds": [
+            "pip install -r requirements.txt"
+          ]
+        },
+        "start": {
+          "cmds": [
+            "uvicorn main:app --host 0.0.0.0 --port $PORT"
+          ]
+        }
+      }
+    }
+  }
+}
